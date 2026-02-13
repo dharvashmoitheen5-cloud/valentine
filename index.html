@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Love</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- PAGE 1 -->
+<div class="page active" id="page1">
+  <div class="card">
+    <img src="cat.gif" alt="Cute Cat" class="cat-gif">
+    <h1>Will you be my Valentine? 💍</h1>
+    <button class="yes" onclick="nextPage(5)">Yes ❤️</button>
+    <button class="no" onclick="nextPage(2)">No 💔</button>
+  </div>
+</div>
+
+<!-- PAGE 2 -->
+<div class="page" id="page2">
+  <div class="card">
+    <img src="cat2.gif" alt="Cute Cat" class="cat-gif">
+    <h1>Please Think Again 🥺</h1>
+    <button class="yes" onclick="nextPage(5)">Okay Yes ❤️</button>
+    <button class="no" onclick="nextPage(3)">Still No 😢</button>
+  </div>
+</div>
+
+<!-- PAGE 3 -->
+<div class="page" id="page3">
+  <div class="card">
+    <img src="cat5.gif" alt="Cute Cat" class="cat-gif">
+    <h1>I Really Love You ❤️</h1>
+    <button class="yes" onclick="nextPage(5)">Yes ❤️</button>
+    <button class="no" onclick="nextPage(4)">No 😭</button>
+  </div>
+</div>
+
+<!-- PAGE 4 -->
+<div class="page" id="page4">
+  <div class="card">
+    <img src="cat3.gif" alt="Cute Cat" class="cat-gif">
+    <h1>You Are My Forever 💖</h1>
+    <button class="yes" onclick="nextPage(5)">Yes 💍</button>
+    <button class="no" onclick="nextPage(5)">Last No 😅</button>
+  </div>
+</div>
+
+<!-- FINAL PAGE -->
+<div class="page" id="page5">
+  <div class="card">
+    <img src="cat4.gif" alt="Cute Cat" class="cat-gif">
+    <h1 class="golden-text">Thasfiha 🤍</h1> <!-- Change Name -->
+    <h2>Will You Marry Me?</h2>
+
+    <button class="yes" onclick="showLove()">YESSS 💍</button>
+    <button class="no" id="noBtn">No 😅</button>
+
+    <div id="romanticSection">
+      <h2>She Said YES! 💖</h2>
+      <div class="slideshow">
+        <img id="slideImage" src="photo1.jpg">
+      </div>
+      <audio id="loveMusic" src="music.mp3"></audio>
+    </div>
+  </div>
+</div>
+
+<div id="heartsContainer"></div>
+<canvas id="fireworksCanvas"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
