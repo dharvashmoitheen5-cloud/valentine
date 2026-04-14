@@ -1,0 +1,29 @@
+{
+  "name": "valentine",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/dharvashmoitheen5-cloud/valentine.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/dharvashmoitheen5-cloud/valentine/issues"
+  },
+  "homepage": "https://github.com/dharvashmoitheen5-cloud/valentine#readme",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "mongoose": "^9.4.1",
+    "nodemailer": "^8.0.5",
+    "useragent": "^2.3.0"
+  }
+}
